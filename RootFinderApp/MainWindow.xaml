@@ -1,0 +1,96 @@
+<Window x:Class="RootFinderApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:oxy="http://oxyplot.org/wpf"
+        mc:Ignorable="d"
+        Title="Root Finder App" Height="650" Width="900">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- ===== MENU ===== -->
+        <Menu>
+            <MenuItem Header="Файл">
+                <MenuItem Header="Завантажити XML" Click="LoadXml_Click"/>
+                <MenuItem Header="Зберегти XML" Click="SaveXml_Click"/>
+            </MenuItem>
+        </Menu>
+
+        <!-- ===== INPUT ===== -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,10">
+            <TextBox x:Name="txtF"
+                     Width="140"
+                     Margin="5"
+                     ToolTip="Поліном f(x), напр. x^2 + 3*x - 5"
+                     Tag="f(x)"/>
+
+            <TextBox x:Name="txtG"
+                     Width="140"
+                     Margin="5"
+                     ToolTip="Поліном g(x), напр. x + 1"
+                     Tag="g(x)"/>
+
+            <TextBox x:Name="txtA"
+                     Width="80"
+                     Margin="5"
+                     ToolTip="Ліва межа a"/>
+
+            <TextBox x:Name="txtB"
+                     Width="80"
+                     Margin="5"
+                     ToolTip="Права межа b"/>
+
+            <TextBox x:Name="txtEps"
+                     Width="80"
+                     Margin="5"
+                     ToolTip="Точність ε"/>
+
+            <Button Content="Знайти корені"
+                    Margin="5"
+                    Click="BtnSolve_Click"/>
+
+            <Button Content="Звіт"
+                    Margin="5"
+                    Click="BtnReport_Click"/>
+        </StackPanel>
+
+        <!-- ===== DATA + GRAPH ===== -->
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="300"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- g(x) points -->
+            <DataGrid x:Name="dataGrid"
+                      AutoGenerateColumns="False"
+                      CanUserAddRows="True"
+                      Margin="0,0,10,0">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="X" Binding="{Binding X}" Width="*"/>
+                    <DataGridTextColumn Header="Y" Binding="{Binding Y}" Width="*"/>
+                </DataGrid.Columns>
+            </DataGrid>
+
+            <!-- Plot -->
+            <oxy:PlotView x:Name="plotView" Grid.Column="1"/>
+        </Grid>
+
+        <!-- ===== RESULT ===== -->
+        <StackPanel Grid.Row="3" Margin="0,10">
+            <TextBlock Text="Результат:" FontWeight="Bold"/>
+            <TextBox x:Name="txtResult"
+                     Height="80"
+                     IsReadOnly="True"
+                     TextWrapping="Wrap"/>
+        </StackPanel>
+
+    </Grid>
+</Window>

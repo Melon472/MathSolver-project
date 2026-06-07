@@ -1,0 +1,11 @@
+D:\Учёба\Курсова 2\MathSolverLibrary\Kursova\obj\Debug\net8.0\MathSolverLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\Учёба\Курсова 2\MathSolverLibrary\Kursova\obj\Debug\net8.0\MathSolverLibrary.AssemblyInfoInputs.cache
+D:\Учёба\Курсова 2\MathSolverLibrary\Kursova\obj\Debug\net8.0\MathSolverLibrary.AssemblyInfo.cs
+D:\Учёба\Курсова 2\MathSolverLibrary\Kursova\obj\Debug\net8.0\MathSolverLibrary.csproj.CoreCompileInputs.cache
+D:\Учёба\Курсова 2\MathSolverLibrary\Kursova\bin\Debug\net8.0\MathSolverLibrary.deps.json
+D:\Учёба\Курсова 2\MathSolverLibrary\Kursova\bin\Debug\net8.0\MathSolverLibrary.dll
+D:\Учёба\Курсова 2\MathSolverLibrary\Kursova\bin\Debug\net8.0\MathSolverLibrary.pdb
+D:\Учёба\Курсова 2\MathSolverLibrary\Kursova\obj\Debug\net8.0\MathSolverLibrary.dll
+D:\Учёба\Курсова 2\MathSolverLibrary\Kursova\obj\Debug\net8.0\refint\MathSolverLibrary.dll
+D:\Учёба\Курсова 2\MathSolverLibrary\Kursova\obj\Debug\net8.0\MathSolverLibrary.pdb
+D:\Учёба\Курсова 2\MathSolverLibrary\Kursova\obj\Debug\net8.0\ref\MathSolverLibrary.dll

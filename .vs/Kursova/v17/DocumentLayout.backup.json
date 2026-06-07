@@ -1,0 +1,278 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{271F0F9B-8C4D-4F28-B361-569D03F4AB9E}|RootFinderApp\\RootFinderApp.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 2\\mathsolverlibrary\\rootfinderapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{271F0F9B-8C4D-4F28-B361-569D03F4AB9E}|RootFinderApp\\RootFinderApp.csproj|solutionrelative:rootfinderapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271F0F9B-8C4D-4F28-B361-569D03F4AB9E}|RootFinderApp\\RootFinderApp.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 2\\mathsolverlibrary\\rootfinderapp\\rootfinderapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{271F0F9B-8C4D-4F28-B361-569D03F4AB9E}|RootFinderApp\\RootFinderApp.csproj|solutionrelative:rootfinderapp\\rootfinderapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 2\\mathsolverlibrary\\kursova\\models\\rootsearchresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|solutionrelative:kursova\\models\\rootsearchresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 2\\mathsolverlibrary\\kursova\\models\\equationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|solutionrelative:kursova\\models\\equationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 2\\mathsolverlibrary\\kursova\\models\\datapoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|solutionrelative:kursova\\models\\datapoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 2\\mathsolverlibrary\\kursova\\models\\mathproblem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|solutionrelative:kursova\\models\\mathproblem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 2\\mathsolverlibrary\\kursova\\math\\polynomialparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|solutionrelative:kursova\\math\\polynomialparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 2\\mathsolverlibrary\\kursova\\math\\polynomial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|solutionrelative:kursova\\math\\polynomial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 2\\mathsolverlibrary\\kursova\\math\\lagrangeinterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|solutionrelative:kursova\\math\\lagrangeinterpolator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 2\\mathsolverlibrary\\kursova\\math\\bisectionsolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|solutionrelative:kursova\\math\\bisectionsolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271F0F9B-8C4D-4F28-B361-569D03F4AB9E}|RootFinderApp\\RootFinderApp.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 2\\mathsolverlibrary\\rootfinderapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{271F0F9B-8C4D-4F28-B361-569D03F4AB9E}|RootFinderApp\\RootFinderApp.csproj|solutionrelative:rootfinderapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB0A535-FE57-42FE-9A33-D023F7C8AD34}|ConsoleTester\\ConsoleTester.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 2\\mathsolverlibrary\\consoletester\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB0A535-FE57-42FE-9A33-D023F7C8AD34}|ConsoleTester\\ConsoleTester.csproj|solutionrelative:consoletester\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271F0F9B-8C4D-4F28-B361-569D03F4AB9E}|RootFinderApp\\RootFinderApp.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 2\\mathsolverlibrary\\rootfinderapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{271F0F9B-8C4D-4F28-B361-569D03F4AB9E}|RootFinderApp\\RootFinderApp.csproj|solutionrelative:rootfinderapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 2\\mathsolverlibrary\\kursova\\io\\xmldataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D083F12-7B49-4852-9B5F-86BE5C5696AB}|Kursova\\MathSolverLibrary.csproj|solutionrelative:kursova\\io\\xmldataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271F0F9B-8C4D-4F28-B361-569D03F4AB9E}|RootFinderApp\\RootFinderApp.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 2\\mathsolverlibrary\\rootfinderapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{271F0F9B-8C4D-4F28-B361-569D03F4AB9E}|RootFinderApp\\RootFinderApp.csproj|solutionrelative:rootfinderapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RootFinderApp",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\RootFinderApp\\RootFinderApp.csproj",
+              "RelativeDocumentMoniker": "RootFinderApp\\RootFinderApp.csproj",
+              "ToolTip": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\RootFinderApp\\RootFinderApp.csproj",
+              "RelativeToolTip": "RootFinderApp\\RootFinderApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-20T14:59:02.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PolynomialParser.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\Math\\PolynomialParser.cs",
+              "RelativeDocumentMoniker": "Kursova\\Math\\PolynomialParser.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\Math\\PolynomialParser.cs",
+              "RelativeToolTip": "Kursova\\Math\\PolynomialParser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T14:30:28.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RootSearchResult.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\Models\\RootSearchResult.cs",
+              "RelativeDocumentMoniker": "Kursova\\Models\\RootSearchResult.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\Models\\RootSearchResult.cs",
+              "RelativeToolTip": "Kursova\\Models\\RootSearchResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T13:23:39.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\RootFinderApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RootFinderApp\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\RootFinderApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "RootFinderApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:05:11.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BisectionSolver.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\Math\\BisectionSolver.cs",
+              "RelativeDocumentMoniker": "Kursova\\Math\\BisectionSolver.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\Math\\BisectionSolver.cs*",
+              "RelativeToolTip": "Kursova\\Math\\BisectionSolver.cs*",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwDwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T13:09:48.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EquationResult.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\Models\\EquationResult.cs",
+              "RelativeDocumentMoniker": "Kursova\\Models\\EquationResult.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\Models\\EquationResult.cs",
+              "RelativeToolTip": "Kursova\\Models\\EquationResult.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T12:02:04.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\RootFinderApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "RootFinderApp\\MainWindow.xaml",
+              "ToolTip": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\RootFinderApp\\MainWindow.xaml",
+              "RelativeToolTip": "RootFinderApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-13T17:05:12.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MathProblem.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\Models\\MathProblem.cs",
+              "RelativeDocumentMoniker": "Kursova\\Models\\MathProblem.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\Models\\MathProblem.cs",
+              "RelativeToolTip": "Kursova\\Models\\MathProblem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T12:02:22.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\RootFinderApp\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "RootFinderApp\\AssemblyInfo.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\RootFinderApp\\AssemblyInfo.cs",
+              "RelativeToolTip": "RootFinderApp\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T16:58:30.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LagrangeInterpolator.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\Math\\LagrangeInterpolator.cs",
+              "RelativeDocumentMoniker": "Kursova\\Math\\LagrangeInterpolator.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\Math\\LagrangeInterpolator.cs",
+              "RelativeToolTip": "Kursova\\Math\\LagrangeInterpolator.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:15:23.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DataPoint.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\Models\\DataPoint.cs",
+              "RelativeDocumentMoniker": "Kursova\\Models\\DataPoint.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\Models\\DataPoint.cs*",
+              "RelativeToolTip": "Kursova\\Models\\DataPoint.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T18:28:11.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Polynomial.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\Math\\Polynomial.cs",
+              "RelativeDocumentMoniker": "Kursova\\Math\\Polynomial.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\Math\\Polynomial.cs",
+              "RelativeToolTip": "Kursova\\Math\\Polynomial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:03:11.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "XmlDataService.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\IO\\XmlDataService.cs",
+              "RelativeDocumentMoniker": "Kursova\\IO\\XmlDataService.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\Kursova\\IO\\XmlDataService.cs",
+              "RelativeToolTip": "Kursova\\IO\\XmlDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T12:02:56.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\RootFinderApp\\App.xaml",
+              "RelativeDocumentMoniker": "RootFinderApp\\App.xaml",
+              "ToolTip": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\RootFinderApp\\App.xaml",
+              "RelativeToolTip": "RootFinderApp\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-13T18:00:38.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\ConsoleTester\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleTester\\Program.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0451\u0431\u0430\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 2\\MathSolverLibrary\\ConsoleTester\\Program.cs",
+              "RelativeToolTip": "ConsoleTester\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T18:15:02.986Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
